@@ -1,0 +1,828 @@
+{
+ "models": [
+  [
+   "ds",
+   "DeepSeek API",
+   "Flash API · dsh",
+   "The Long Way Home",
+   [
+    9,
+    9,
+    9.5,
+    9.5,
+    9.5,
+    10,
+    9.5,
+    9.5
+   ],
+   [
+    10,
+    10,
+    7.5,
+    7.5,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "Best overall. The light on the water, lighthouse beam, believable weight transfer and carefully modeled beak make this the most complete ride. The fish, string lights and life rings tell a story even at phone size.",
+   "A 145-position self-test and runtime diagnostics are documented. I reproduced the views and controls. The reported token total includes cached input.",
+   "27,745,051 reported · 31m 18s",
+   "0.170.0"
+  ],
+  [
+   "local",
+   "Pelican Coast",
+   "Codex · this session",
+   "The Boardwalk",
+   [
+    9.5,
+    9,
+    9,
+    8.5,
+    8.5,
+    9.5,
+    8.5,
+    9.5
+   ],
+   [
+    10,
+    10,
+    7.5,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    5
+   ],
+   "Best mechanical clearance and strongest face. The hook, layered blue primaries, teal bicycle and animated passenger stay legible on a phone. The simple leg transitions and unusually bright reflections cost polish.",
+   "The original run used software previews and 3,600 crank positions per leg. This review adds actual Chrome captures. Its earlier metrics file honestly labels the unavailable counts.",
+   "Counts unavailable · ~13m 40s",
+   "WebGL 2"
+  ],
+  [
+   "nemo",
+   "Nemochonk",
+   "MXFP4 · Basalt",
+   "Pelican at Golden Hour",
+   [
+    6.5,
+    7.5,
+    7,
+    8,
+    6.5,
+    8,
+    8,
+    7
+   ],
+   [
+    10,
+    10,
+    5,
+    10,
+    7.5,
+    10,
+    10,
+    7.5,
+    7.5,
+    5
+   ],
+   "Best balance among the compact Three.js entries. Its rider has a clear S-curve, a good pouch and stable pedal motion. The front triangle is the first thing to rebuild.",
+   "Its log covers leg reach, wheel height, tangent residual and rear basket clearance. Those tests miss the front wheel cutting through the frame.",
+   "Counts unavailable · ~6m 58s",
+   "0.160.0"
+  ],
+  [
+   "q4",
+   "Qwen4-35B-A3B",
+   "NVFP4 · Basalt",
+   "Pelican Coast Ride",
+   [
+    5,
+    6,
+    6,
+    8,
+    6.5,
+    8.5,
+    8,
+    6.5
+   ],
+   [
+    7.5,
+    5,
+    5,
+    10,
+    7.5,
+    10,
+    10,
+    7.5,
+    7.5,
+    0
+   ],
+   "Good use of moving chain links, wing and leg solvers, a front basket and a simulated scarf. The most consequential fault is the world-space wheel height.",
+   "The strongest verification notes after DeepSeek, including a supplied preview. The pose test confirms reach but reveals a contact error the notes missed. The notes omit all four requested session figures.",
+   "No session totals or elapsed time · extra preview PNG",
+   "0.160.0"
+  ],
+  [
+   "hy",
+   "Hy41 Flash",
+   "GSQ-RCO IQ3_K_S · Strata",
+   "Pelican Express",
+   [
+    4.5,
+    5.5,
+    6.5,
+    7,
+    8,
+    7.5,
+    5.5,
+    7
+   ],
+   [
+    10,
+    5,
+    2.5,
+    10,
+    7.5,
+    7.5,
+    10,
+    10,
+    7.5,
+    10
+   ],
+   "Beautiful warm haze, convincing lamp halos and a lively silhouette. The disconnected stem is conspicuous even at normal viewing distance, and pitching the bicycle breaks exact ground contact.",
+   "Its metrics document the generation budget. They do not include a rig test. My browser runs found no console error.",
+   "35,213,547 reported · 1h 50m 14s",
+   "0.169.0"
+  ],
+  [
+   "m35",
+   "Muse Glimmer 3.5-bit",
+   "STQ · Basalt",
+   "The Pelican Commute",
+   [
+    5.5,
+    6,
+    5,
+    6.5,
+    5,
+    6.5,
+    5,
+    5.5
+   ],
+   [
+    10,
+    10,
+    5,
+    10,
+    5,
+    7.5,
+    7.5,
+    7.5,
+    7.5,
+    5
+   ],
+   "The better of the two Muse rides for bicycle visibility. It has matching wheel rates, a ratio-driven crank and a clear side profile. Exposed tube ends and the rear rack spoil the illusion up close.",
+   "The log reports timing and explains why token counts were unavailable. I found no documented cycle test and reproduced the rear load conflict from the mesh positions.",
+   "Counts unavailable · ~3m 45s",
+   "0.160.0"
+  ],
+  [
+   "m3",
+   "Muse Glimmer 3-bit",
+   "STQ · Basalt",
+   "Golden Hour Pelican",
+   [
+    4.5,
+    4.5,
+    4.5,
+    5.5,
+    5,
+    6,
+    5.5,
+    4.5
+   ],
+   [
+    10,
+    7.5,
+    5,
+    5,
+    5,
+    7.5,
+    7.5,
+    7.5,
+    5,
+    5
+   ],
+   "The small build includes a spring response, eye blinks and a readable gold rim on the wheels. The rail, backwards crank and displaced pouch overwhelm those details.",
+   "Its log reports a syntax check and one Chrome capture. A successful launch did not expose the sign error or rear wheel overlap.",
+   "Counts unavailable · ~19m 42s",
+   "0.170.0"
+  ],
+  [
+   "q38",
+   "Qwen38 Flash Next",
+   "IQ3_S · Strata",
+   "Pelican Cruise",
+   [
+    3.5,
+    4,
+    5,
+    6.5,
+    3,
+    7,
+    3,
+    4.5
+   ],
+   [
+    7.5,
+    2.5,
+    7.5,
+    5,
+    5,
+    7.5,
+    7.5,
+    2.5,
+    2.5,
+    10
+   ],
+   "Most ambitious underperformer. It models individual feathers, lighting, effort and cadence. Broken spokes and a failed ocean shader affect the two most prominent pieces of the scene.",
+   "Every independent run logged the same shader failure. The metrics file describes reading a home-directory session log, which conflicts with the directory rule. The requested figures are present.",
+   "9,051,329 reported · ~48m 05s",
+   "0.169.0"
+  ]
+ ],
+ "weights": [
+  20,
+  15,
+  15,
+  15,
+  10,
+  5,
+  10,
+  10
+ ],
+ "issues": {
+  "ds": [
+   [
+    "detail",
+    [
+     690,
+     436,
+     31,
+     "Frame",
+     "Fender and down tube overlap",
+     "At neutral steer the down tube passes 0.521 from the hub. Its 0.030 radius leaves 0.491 inside the mudguard’s 0.498–0.530 band. The tire itself clears.",
+     "§1888–1891, 1996–1998"
+    ],
+    [
+     584,
+     497,
+     28,
+     "Drive",
+     "Tooth count disagrees with gearing",
+     "The modeled sprockets have 38 and 20 teeth, a 1.90 ratio. The motion uses 0.150 ÷ 0.084 ≈ 1.79. The teeth cannot stay indexed to a common chain pitch.",
+     "§433–440, 1847, 2063, 2933–2936"
+    ]
+   ],
+   [
+    "portrait",
+    [
+     969,
+     307,
+     22,
+     "World",
+     "Foliage above the island",
+     "The dark cypress clusters at right float above the ridge. Their heights follow a separate curve from the rock surface.",
+     "§1556–1583"
+    ],
+    [
+     474,
+     480,
+     34,
+     "Art",
+     "Fish and flight feathers merge",
+     "Long dark feathers run through the silhouette of the fish. At this angle it takes a second look to separate the passenger from the rider.",
+     "Portrait • composition"
+    ]
+   ],
+   [
+    "hero",
+    [
+     603,
+     606,
+     29,
+     "Framing",
+     "Very little space above the dock",
+     "Here the front tire ends around y = 600 and the control panel starts near y = 610. The narrow gap crowds the road contact.",
+     "Hero • 1200 × 750"
+    ]
+   ]
+  ],
+  "local": [
+   [
+    "low",
+    [
+     677,
+     195,
+     35,
+     "Frame",
+     "Steering pivots do not share an axis",
+     "The fork yaws around the crown and the bars yaw around the stem on separate vertical axes. The tiny steering angle hides most of the discrepancy.",
+     "§412, 779–780"
+    ],
+    [
+     478,
+     194,
+     26,
+     "Art",
+     "Hard feather boundary",
+     "White thigh feathers stop in a jagged ring around the orange leg. It is especially apparent above the near knee.",
+     "§744–752"
+    ]
+   ],
+   [
+    "portrait",
+    [
+     526,
+     475,
+     36,
+     "Art",
+     "Visible breast seam",
+     "The neck and torso meet in a scalloped patch of different shading. The overlap is easy to see beneath the scarf.",
+     "Portrait • join"
+    ],
+    [
+     306,
+     417,
+     50,
+     "Light",
+     "Sparkle competes with the face",
+     "The bright water breaks into dense, nearly white flecks behind the scarf and passenger. The effect is much busier than the distant sky.",
+     "Portrait • reflection"
+    ]
+   ],
+   [
+    "twilight",
+    [
+     212,
+     36,
+     27,
+     "HUD",
+     "Moon washes out the title",
+     "At twilight the pale lettering falls across the moon. The center of the wordmark loses contrast at this viewport.",
+     "Twilight • 1200 × 750"
+    ]
+   ]
+  ],
+  "nemo": [
+   [
+    "low",
+    [
+     667,
+     341,
+     28,
+     "Frame",
+     "Down tube crosses the tire",
+     "The down tube continues through the tire to a head joint just 0.499 from the hub, well inside a 0.780 wheel. This is a physical intersection in the wheel plane.",
+     "§497–507, 553–567"
+    ],
+    [
+     922,
+     587,
+     39,
+     "World",
+     "Spray looks like square pixels",
+     "Several bright particles remain large, hard-edged squares in the foreground, including below the pier.",
+     "Low Wheel • particles"
+    ]
+   ],
+   [
+    "detail",
+    [
+     723,
+     336,
+     32,
+     "Framing",
+     "Lighthouse visible inside the pouch",
+     "In Portrait the tower lines up directly behind the translucent throat. Its dark vertical stripe reads as an internal structure.",
+     "Portrait • sightline"
+    ],
+    [
+     444,
+     298,
+     36,
+     "Art",
+     "Ribbon almost vanishes",
+     "Both strips widen across the depth axis only. From this angle the scarf becomes thin broken strokes behind the neck.",
+     "§928–956"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     366,
+     551,
+     23,
+     "Mobile",
+     "Front tire runs off screen",
+     "At 390 px wide the tire is cropped on the right, and the control panel covers part of the lower edge.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ],
+  "q4": [
+   [
+    "low",
+    [
+     721,
+     546,
+     35,
+     "Contact",
+     "Front wheel rides above the deck",
+     "In 720 crank poses the world-space front hub height minus radius was +0.0435 to +0.0515 m. The rear residual ranged from −0.0040 to +0.0040 m.",
+     "§853–886, 1874–1877"
+    ],
+    [
+     625,
+     207,
+     28,
+     "Frame",
+     "Fork assembly shifts off the head tube",
+     "The wheel already uses bike coordinates when the tilted steering group rotates it again. The crown reference moves about 0.025 m from its frame point.",
+     "§853–874 • world transform"
+    ],
+    [
+     763,
+     198,
+     21,
+     "Wheels",
+     "Spokes miss the center plane",
+     "The spokes stay at z = ±0.030 at both ends. The centered rim tube reaches only ±0.014, leaving the spoke tips outside the rim.",
+     "§790–816"
+    ]
+   ],
+   [
+    "portrait",
+    [
+     527,
+     458,
+     39,
+     "Art",
+     "Wings read as bare arms",
+     "The round elbow and straight tubular forearm dominate. Tiny pointed feathers at the wrist do little to soften the outline.",
+     "Portrait • silhouette"
+    ],
+    [
+     998,
+     351,
+     55,
+     "Light",
+     "Sea lacks surface detail",
+     "At this height the ocean reads as a nearly uniform dark band. It is hard to find the requested warm glints or moving wave crests.",
+     "Portrait • water"
+    ]
+   ],
+   [
+    "hero",
+    [
+     1010,
+     371,
+     54,
+     "Framing",
+     "Near-side lamps cut into the shot",
+     "A thick moving post fills the right side from top to bottom. The foreground lamps repeatedly enter the hero camera’s view.",
+     "§1782–1790"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     376,
+     567,
+     14,
+     "Mobile",
+     "Wheel touches the right crop",
+     "The outside tire edge is cut by the viewport. The scarf also exits the opposite side.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ],
+  "hy": [
+   [
+    "portrait",
+    [
+     447,
+     475,
+     18,
+     "Frame",
+     "Handlebars float above the frame",
+     "The stem starts 0.15 units beyond the head tube, with no connector. The gold joint and hanging chrome stem have open air between them.",
+     "§819–837"
+    ],
+    [
+     710,
+     493,
+     28,
+     "Art",
+     "Scarf emerges through the belly",
+     "A red strip disappears into the torso and reappears below it, next to the seat tube.",
+     "Portrait • cloth"
+    ],
+    [
+     625,
+     442,
+     32,
+     "Art",
+     "Wing joints look like cut pipe",
+     "The forearm is an unbroken cylinder. A separate comb of thin feathers sits below the elbow instead of forming a wing contour.",
+     "Portrait • anatomy"
+    ]
+   ],
+   [
+    "low",
+    [
+     465,
+     443,
+     32,
+     "Frame",
+     "Tire meets the lower frame",
+     "The nearest down-tube center is 0.395 from a 0.440 wheel. With a 0.019 tube radius, the center-plane clearance is about −0.064.",
+     "§78–85, 753–757"
+    ],
+    [
+     486,
+     530,
+     36,
+     "Framing",
+     "Post hides the wheel",
+     "A near-side post crosses the hub and tire in the preset meant to showcase the bicycle.",
+     "Low Wheel • sightline"
+    ],
+    [
+     748,
+     590,
+     25,
+     "Contact",
+     "Pedaling tips the whole bike",
+     "The ±0.006 rad rotation around Z changes the two axle heights in opposite directions by roughly 0.004 units. Both wheels cannot stay at y = 0.",
+     "§78–81, 1518–1534"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     370,
+     558,
+     19,
+     "Mobile",
+     "Rear wheel is cropped",
+     "The back of the bicycle and basket extend beyond the right edge at phone width.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ],
+  "m35": [
+   [
+    "low",
+    [
+     403,
+     294,
+     38,
+     "Frame",
+     "Rack cuts through the wheel",
+     "The load platform spans x = −0.89 to −0.47 at y = 0.55. The rear wheel reaches y = 0.68. Its upper arc passes through the platform and basket.",
+     "§413–414, 459–460, 588–595"
+    ],
+    [
+     625,
+     244,
+     23,
+     "Frame",
+     "Almost no tire clearance",
+     "The down-tube centerline passes 0.346 from a 0.340 wheel. The tube radius is 0.019, so neutral clearance is −0.013 before adding the fender.",
+     "§413–418, 441, 483–491"
+    ],
+    [
+     480,
+     267,
+     23,
+     "Art",
+     "Open-looking knee joint",
+     "The flat end of the thigh crosses the narrow shin like two rods. There is no rounded knee or feather transition.",
+     "§709–713, 884–885"
+    ]
+   ],
+   [
+    "detail",
+    [
+     651,
+     391,
+     20,
+     "Art",
+     "Abrupt elbow joint",
+     "The wing segments visibly end in flat caps and the grip is a dark dot. This weakens the hand-to-bar contact.",
+     "Portrait • wing"
+    ],
+    [
+     753,
+     237,
+     30,
+     "Art",
+     "Pouch looks like two beads",
+     "Two separate ovals sit under the bill, with a pronounced step where the smaller throat piece overlaps.",
+     "§672–678"
+    ],
+    [
+     497,
+     276,
+     36,
+     "World",
+     "Flat shelf on the headland",
+     "A wide, thin green slab overhangs a steep triangular hill. Its straight edge and exposed underside dominate the lighthouse base.",
+     "§352–371"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     246,
+     195,
+     23,
+     "Mobile",
+     "Header touches the head",
+     "The instruction panel overlaps the crest. It takes roughly the top fifth of the display, limiting space for the character.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ],
+  "m3": [
+   [
+    "low",
+    [
+     172,
+     265,
+     37,
+     "Frame",
+     "Rear wheel enters the basket",
+     "The basket starts at y = 0.55 directly above the rear hub. The wheel peaks at 0.70, putting 0.15 of the wheel inside the basket envelope.",
+     "§107–109, 616–626"
+    ],
+    [
+     327,
+     399,
+     37,
+     "Drive",
+     "Crank turns backwards",
+     "For positive speed the wheels turn through negative Z angles while the crank advances through positive ones. Its 1.9 factor is independent of the cog ratio.",
+     "§865–875 • motion equations"
+    ],
+    [
+     960,
+     220,
+     19,
+     "Wheels",
+     "Rim and tire leave a gap",
+     "The rim ends at radius 0.311 and the tire starts at 0.314. The narrow gap shows as a bright line between the two dark rings.",
+     "§491–494"
+    ]
+   ],
+   [
+    "portrait",
+    [
+     667,
+     243,
+     50,
+     "Art",
+     "Pouch wraps around the neck",
+     "The translucent lobes sit behind the bill, on both sides of the throat. There is no continuous hanging pouch under the long lower mandible.",
+     "§731–736"
+    ],
+    [
+     836,
+     159,
+     28,
+     "Art",
+     "Blunt bill tip",
+     "The upper mandible ends in a thick rounded cap. Its tip does not curl down over the lower bill.",
+     "Portrait • silhouette"
+    ],
+    [
+     836,
+     304,
+     18,
+     "World",
+     "Lighthouse floats above shore",
+     "The red and white tower ends in midair, with a strip of orange sky between the base and the hill.",
+     "§385–403"
+    ]
+   ],
+   [
+    "hero",
+    [
+     677,
+     548,
+     49,
+     "Framing",
+     "Railing masks the drivetrain",
+     "A dark beam spans the screen, and the nearest post obscures most of the front hub and crank in the default view.",
+     "Hero • foreground"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     278,
+     609,
+     34,
+     "Mobile",
+     "Controls cover the bicycle",
+     "The phone panel and the passing rail hide the drive, ground contact and much of the front wheel.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ],
+  "q38": [
+   [
+    "low",
+    [
+     1083,
+     326,
+     49,
+     "Wheels",
+     "Spokes stop in midair",
+     "The unit cylinder is centered on the hub endpoint instead of the midpoint. Its outer half reaches only around halfway to the rim. The orange reflectors are stranded too.",
+     "§1904–1923"
+    ],
+    [
+     415,
+     522,
+     35,
+     "Drive",
+     "Platforms rotate with each stroke",
+     "The pitch expression reaches about ±6.4°. A separate pitch term turns the foot relative to the platform, so the soles do not stay flush.",
+     "§3296–3306 • motion equations"
+    ]
+   ],
+   [
+    "motion",
+    [
+     1039,
+     253,
+     57,
+     "Runtime",
+     "Ocean shader fails to compile",
+     "Chrome reports “vector field selection out of range” twice. The shader declares p as vec2 and reads p.z. The brown backdrop has no rendered wave surface.",
+     "§1226, 1252–1253 • console 258–259"
+    ],
+    [
+     614,
+     79,
+     21,
+     "World",
+     "Tower hangs above the ridge",
+     "A column descends from the top of the frame and ends above the silhouette of the headland.",
+     "Hero • skyline"
+    ],
+    [
+     603,
+     287,
+     39,
+     "Art",
+     "Striping overwhelms plumage",
+     "Dense parallel ridges cover the face, body and legs. The high-contrast stripes fight the shape of the feathers.",
+     "Hero • surface treatment"
+    ]
+   ],
+   [
+    "twilight",
+    [
+     808,
+     560,
+     66,
+     "Framing",
+     "Foreground furniture hides the drive",
+     "A large wooden panel and the rail pass between the camera and the bike. Most of the lower bicycle vanishes in this frame.",
+     "Twilight • foreground"
+    ]
+   ],
+   [
+    "mobile",
+    [
+     249,
+     545,
+     32,
+     "Mobile",
+     "The bicycle disappears under the HUD",
+     "At phone width, the fence and control panel obscure both wheels, the crank and the feet.",
+     "390 × 844 • Morning"
+    ]
+   ]
+  ]
+ }
+}

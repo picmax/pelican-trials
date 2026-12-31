@@ -1,0 +1,9 @@
+﻿Production,Build,Quality rank,Quality /100,Rules rank,Rules /100,Combined rank,Combined /100,Spatial accuracy (20%),Consistency (15%),Art and form (15%),Secondary motion (15%),Lighting (10%),Scope (5%),Verification (10%),Direction (10%),Rule - Files & scope,Rule - Wheels,Rule - Frame,Rule - Drive,Rule - Pelican,Rule - Contact,Rule - Life,Rule - Coast,Rule - Controls,Rule - Metrics,Reported usage and time
+DeepSeek API,Flash API · dsh,1,93.5,1,95,1,93.8,9,9,9.5,9.5,9.5,10,9.5,9.5,10,10,7.5,7.5,10,10,10,10,10,10,"27,745,051 reported · 31m 18s"
+Pelican Coast,Codex · this session,2,90,2,92.5,2,90.5,9.5,9,9,8.5,8.5,9.5,8.5,9.5,10,10,7.5,10,10,10,10,10,10,5,Counts unavailable · ~13m 40s
+Nemochonk,MXFP4 · Basalt,3,72.25,3,82.5,3,74.3,6.5,7.5,7,8,6.5,8,8,7,10,10,5,10,7.5,10,10,7.5,7.5,5,Counts unavailable · ~6m 58s
+Qwen4-35B-A3B,NVFP4 · Basalt,4,65.25,6,70,4,66.2,5,6,6,8,6.5,8.5,8,6.5,7.5,5,5,10,7.5,10,10,7.5,7.5,0,No session totals or elapsed time · extra preview PNG
+Hy41 Flash,GSQ-RCO IQ3_K_S · Strata,5,61.75,4,80,5,65.4,4.5,5.5,6.5,7,8,7.5,5.5,7,10,5,2.5,10,7.5,7.5,10,10,7.5,10,"35,213,547 reported · 1h 50m 14s"
+Muse Glimmer 3.5-bit,STQ · Basalt,6,56,5,75,6,59.8,5.5,6,5,6.5,5,6.5,5,5.5,10,10,5,10,5,7.5,7.5,7.5,7.5,5,Counts unavailable · ~3m 45s
+Muse Glimmer 3-bit,STQ · Basalt,7,48.75,7,65,7,52,4.5,4.5,4.5,5.5,5,6,5.5,4.5,10,7.5,5,5,5,7.5,7.5,7.5,5,5,Counts unavailable · ~19m 42s
+Qwen38 Flash Next,IQ3_S · Strata,8,44.25,8,57.5,8,46.9,3.5,4,5,6.5,3,7,3,4.5,7.5,2.5,7.5,5,5,7.5,7.5,2.5,2.5,10,"9,051,329 reported · ~48m 05s"
