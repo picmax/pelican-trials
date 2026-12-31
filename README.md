@@ -8,6 +8,12 @@ Eight AI builds had the same assignment. Put a pelican on a bicycle at golden ho
 
 Try watching the **front tire at 0:05**. In the Qwen4 build, the front hub sat 4.35–5.15 cm higher than its wheel radius across 720 sampled crank positions. You can [inspect the marked frame](https://picmax.github.io/pelican-trials/#q4) and [run the scene](https://picmax.github.io/pelican-trials/submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/) to compare the evidence with the ride.
 
+## What does the prompt test?
+
+A bicycle ties every part of the animation together. Change the crank position and the foot must follow, the knee must clear the frame and the rider must stay on the saddle. The pelican adds a second challenge. Its bill, pouch and feathers have to convey weight and character as the camera moves.
+
+[Switch between two views of the same ride and explore the eight capabilities behind the quality scores.](https://picmax.github.io/pelican-trials/#background)
+
 ## Results
 
 | Rank | Entry and files | Quality | Rules | Combined | Explore |

@@ -74,10 +74,32 @@ header .trail{margin:22px 0 0}header .trail a{color:#ffce84;border-color:#b98d5f
 @media(max-width:880px){.cinema{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:18px}.cinema p{font-size:15px}.cinema h2{margin-top:0}header{padding:20px 0}header h1{margin:18px 0 10px}header p{font-size:16px}.trail{font-size:14px}nav .wrap{gap:17px}}
 @media print{.cinema,.trail{display:none}}
 @media(max-width:620px){nav .wrap{flex-wrap:wrap;justify-content:center;gap:6px 14px;padding:8px 0;height:auto;overflow:visible}nav .wrap a,nav .wrap button{font-size:13px}nav .wrap button{margin:0;padding:4px 8px}html{scroll-padding-top:90px}header .trail{gap:8px 14px;font-size:13px}}
+
+#background{margin:40px 0 46px;border-top:1px solid #afc6c0;padding-top:32px}
+#background .story{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center}
+#background h2{font-size:clamp(32px,3.1vw,46px);margin:10px 0 18px}
+#background p{margin:0 0 14px;line-height:1.55;font-size:17px;max-width:69ch}
+#background .lead{font:normal clamp(20px,1.6vw,24px)/1.36 Georgia,serif}
+#background figure{margin:0;min-width:0;background:#103643;border-radius:10px;overflow:hidden;color:#fffaf0}
+#background img{display:block;width:100%;height:auto}
+#background figcaption{display:flex;align-items:center;flex-wrap:wrap;padding:11px 15px;gap:8px 14px;justify-content:space-between;font-size:14px;font-weight:600}
+#background .angle{display:flex;gap:5px}
+#background button{border:1px solid #659093;border-radius:5px;background:transparent;color:white;padding:7px 12px;font:600 14px 'Segoe UI',Arial;cursor:pointer}
+#background button[aria-pressed=true]{color:#102f39;background:#ffce84;border-color:#ffce84}
+#background button:focus-visible{outline:2px solid white;outline-offset:2px}
+#background .reading{display:grid;grid-template-columns:1fr 1fr;gap:0 4%;margin:16px 0}
+#background h3{font:normal 27px/1.22 Georgia,serif;margin:14px 0 9px}
+#background a{text-decoration:underline;text-decoration-thickness:1px}
+#background .questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 4%;padding:18px 0 4px;margin:0;list-style:none}
+#background li{border-top:1px solid #cdD8d2;padding-top:10px}
+#background li b{display:block;margin-bottom:3px}
+#background li span{float:right;color:#116763;font-weight:600}
+@media(max-width:940px){#background .story,#background .reading,#background .questions{grid-template-columns:1fr}#background .story{gap:11px}#background p{max-width:none}#background .reading{margin:9px 0}#background figure{max-width:690px}#background{margin:26px 0}#background p{font-size:16px}}
+@media print{#background details{display:block}#background .angle{display:none}#background figure{break-inside:avoid}}
 </style>
 <header id="start"><div class="wrap"><div class="topline">Pelican trials &nbsp; / &nbsp; 01 <span>8 entries &nbsp; • &nbsp; 51 findings</span></div>
-<h1>One boardwalk, <i>eight rides.</i></h1><p>One prompt asked for a pelican cycling at golden hour in a single HTML file. DeepSeek won for atmosphere and animation. Codex took second with the clearest bicycle and most expressive face.</p><div class="trail"><a href="https://github.com/picmax/pelican-trials/blob/main/prompt.md">Original prompt</a><a href="https://github.com/picmax/pelican-trials">Source &amp; images</a><a href="results/scores.csv" download>Scores CSV</a><a href="https://github.com/picmax/pelican-trials/releases/tag/v1.0">Downloads</a></div></div></header>
-<nav><div class="wrap"><a href="#watch">Watch</a><a href="#overall">Overall</a><a href="#quality">Quality</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#findings">Findings</a><a href="#method">Method</a><button id="markers">Hide markers</button></div></nav>
+<h1>One boardwalk, <i>eight rides.</i></h1><p>Eight AI builds took on the same challenge. Animate a pelican cycling along a boardwalk at golden hour, keep both webbed feet on the pedals and fit the whole scene into one HTML file.</p><div class="trail"><a href="https://github.com/picmax/pelican-trials/blob/main/prompt.md">Original prompt</a><a href="https://github.com/picmax/pelican-trials">Source &amp; images</a><a href="results/scores.csv" download>Scores CSV</a><a href="https://github.com/picmax/pelican-trials/releases/tag/v1.0">Downloads</a></div></div></header>
+<nav><div class="wrap"><a href="#watch">Watch</a><a href="#background">Background</a><a href="#overall">Overall</a><a href="#quality">Quality</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#findings">Findings</a><a href="#method">Method</a><button id="markers">Hide markers</button></div></nav>
 <main>
 <section id="watch" class="cinema">
 <video id="film" src="media/montage.mp4" controls playsinline preload="none" poster="media/cover.jpg" aria-label="The Pelican Trials synchronized comparison"></video>
@@ -95,6 +117,33 @@ document.querySelector('#cut').onchange=function(){
  film.play().catch(()=>{});
 };
 </script>
+<section id="background" aria-labelledby="introTitle">
+<div class="story"><div>
+<span class="eyebrow">Background &nbsp; / &nbsp; The challenge</span>
+<h2 id="introTitle">Why a pelican on a bicycle?</h2>
+<p class="lead">A pelican can look charming with an oversized bill or a crooked smile. A bicycle gives away a mistake of a few centimeters.</p>
+<p>Start with the pedal. Its path determines where the foot must go. The prompt asks for <b>inverse kinematics</b>, which works backward from that target to find the bend of the knee. The knee must also clear the frame while the rider stays seated. Now turn the handlebars. The front wheel, fork, grips and wings all have to follow. Every one of those relationships has to hold through a full revolution, from any camera angle.</p>
+<p>Switch from <b>Hero</b> to <b>Low Wheel</b> in the Qwen4 example. The legs could reach the pedals in all 720 sampled poses. Yet the front hub sat 4.35–5.15 cm too high throughout the cycle. <a href="#q4-low">Inspect the wheel measurements</a>.</p>
+</div>
+<figure><img id="caseImage" width="1200" height="750" alt="Qwen4’s pelican and bicycle from the three-quarter camera at sunset.">
+<figcaption><span>Qwen4-35B-A3B</span><div class="angle" role="group" aria-label="Compare Qwen4 cameras"><button type="button" data-view="hero" aria-controls="caseImage" aria-pressed="true">Hero</button><button type="button" data-view="low" aria-controls="caseImage" aria-pressed="false">Low Wheel</button></div></figcaption></figure></div>
+<div class="reading"><div><h3>Why does the detail vary so much?</h3>
+<p>A model that writes a reusable function to shape one feather can vary its length, angle and color across a whole wing. Making that wing steer the bicycle takes a different skill. The feathers need to overlap as the wing bends, the tip has to meet the grip and the silhouette has to read against the sky.</p>
+<p>The biggest visual payoff can come from just a few details. <a href="#ds">DeepSeek</a> uses a moving lighthouse beam and a tiny fish passenger to bring the pier to life. <a href="#q38">Qwen38</a> models individual feathers, but a shader error leaves a flat brown backdrop where the waves should be.</p></div>
+<div><h3>What can a successful render hide?</h3>
+<p><a href="#nemo-low">Nemochonk</a> checked leg reach, wheel height and basket clearance. Its down tube still passes through the front tire. A test that measures the wheel’s height above the deck says nothing about its distance from the frame.</p>
+<p>The scores reflect what these eight builds delivered. Each came from a single run, with uneven records of generation time, token use and testing. Those records can’t tell us how much of the difference came from model choice, quantization, available time or revision.</p></div></div>
+<details id="capabilities"><summary>Eight capabilities to watch for &nbsp; · &nbsp; Quality score weights</summary>
+<ul class="questions">
+<li><span>20%</span><b>Spatial accuracy</b>Do the spokes meet the rim? Can the wheel turn without passing through the frame?</li>
+<li><span>15%</span><b>Consistency</b>For each wheel revolution, does the boardwalk move exactly one tire circumference? Do both feet follow their pedals?</li>
+<li><span>15%</span><b>Art and form</b>Can you recognize the pelican by its silhouette alone? Look for the bill’s hook, the throat pouch and the S-curve of the neck.</li>
+<li><span>15%</span><b>Secondary motion</b>Does weight shift with the pedal stroke? Does the pouch lag behind the head while the scarf responds to the breeze?</li>
+<li><span>10%</span><b>Lighting</b>When the sun sets, do the shadows, water and highlights change together? Can you still see the rider’s expression?</li>
+<li><span>5%</span><b>Scope</b>How many demanding parts of the brief work together in one runnable file, from the chain drive to the phone controls?</li>
+<li><span>10%</span><b>Verification</b>Which checks did the author document? What problems surface when you change the camera, pause the ride or test a whole pedal cycle?</li>
+<li><span>10%</span><b>Direction</b>Where does your eye go first? Do the framing, colors and small story details help you follow the rider?</li>
+</ul></details></section>
 <section class="block" id="overall"><span class="eyebrow">Scoreboard &nbsp; / &nbsp; 100 points</span><h2>Combined ranking</h2>
 <p class="intro">Quality counts for 80% and following the prompt counts for 20%. Both scores consider mechanical defects. Codex reviewed all eight builds, including its own entry, Pelican Coast. Select a name to inspect the evidence and run the scene.</p><div class="scroll"><table><thead><tr><th>#</th><th>Production</th><th>Quality</th><th>Rules</th><th>/100</th></tr></thead><tbody><tr><td class="rank">01</td><td><a href="#ds">DeepSeek API</a><small>Flash API · dsh</small></td><td>93.5</td><td>95</td><td class="strong">93.8</td></tr><tr><td class="rank">02</td><td><a href="#local">Codex · Pelican Coast</a><small>Codex · self-assessed</small></td><td>90</td><td>92.5</td><td class="strong">90.5</td></tr><tr><td class="rank">03</td><td><a href="#nemo">Nemochonk</a><small>MXFP4 · Basalt</small></td><td>72.25</td><td>82.5</td><td class="strong">74.3</td></tr><tr><td class="rank">04</td><td><a href="#q4">Qwen4-35B-A3B</a><small>NVFP4 · Basalt</small></td><td>65.25</td><td>70</td><td class="strong">66.2</td></tr><tr><td class="rank">05</td><td><a href="#hy">Hy41 Flash</a><small>GSQ-RCO IQ3_K_S · Strata</small></td><td>61.75</td><td>80</td><td class="strong">65.4</td></tr><tr><td class="rank">06</td><td><a href="#m35">Muse Glimmer 3.5-bit</a><small>STQ · Basalt</small></td><td>56</td><td>75</td><td class="strong">59.8</td></tr><tr><td class="rank">07</td><td><a href="#m3">Muse Glimmer 3-bit</a><small>STQ · Basalt</small></td><td>48.75</td><td>65</td><td class="strong">52</td></tr><tr><td class="rank">08</td><td><a href="#q38">Qwen38 Flash Next</a><small>IQ3_S · Strata</small></td><td>44.25</td><td>57.5</td><td class="strong">46.9</td></tr></tbody></table></div></section><section class="block" id="quality"><span class="eyebrow">01  /  Production quality</span><h2>How the rides compare</h2>
 <p class="intro">Scores run from 0 to 10. Geometry and consistency account for 35% of the result because the brief prioritizes mechanical correctness. Select any production to inspect its labeled screenshots.</p>
@@ -160,6 +209,18 @@ Numbers below are the sum of every `assistant/message → data.usage` record plu
 <dialog id="zoom"><div class="opts"><span id="which"></span><button id="clear">Toggle pins</button><button onclick="this.closest('dialog').close()">Close ×</button></div><div id="enlarge"></div></dialog>
 <script>
 const files={"ds_detail": "submissions/Deepseek%20API/gallery/detail.jpg", "ds_hero": "submissions/Deepseek%20API/gallery/hero.jpg", "ds_low": "submissions/Deepseek%20API/gallery/low.jpg", "ds_mobile": "submissions/Deepseek%20API/gallery/mobile.jpg", "ds_motion": "submissions/Deepseek%20API/gallery/motion.jpg", "ds_portrait": "submissions/Deepseek%20API/gallery/portrait.jpg", "ds_top": "submissions/Deepseek%20API/gallery/top.jpg", "ds_twilight": "submissions/Deepseek%20API/gallery/twilight.jpg", "hy_hero": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/hero.jpg", "hy_low": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/low.jpg", "hy_mobile": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/mobile.jpg", "hy_motion": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/motion.jpg", "hy_portrait": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/portrait.jpg", "hy_top": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/top.jpg", "hy_twilight": "submissions/Hy41%20Flash%20-%20GSQ-RCO%20IQ3_K_S%20-%20Strata/gallery/twilight.jpg", "local_hero": "submissions/Codex/gallery/hero.jpg", "local_low": "submissions/Codex/gallery/low.jpg", "local_mobile": "submissions/Codex/gallery/mobile.jpg", "local_motion": "submissions/Codex/gallery/motion.jpg", "local_portrait": "submissions/Codex/gallery/portrait.jpg", "local_top": "submissions/Codex/gallery/top.jpg", "local_twilight": "submissions/Codex/gallery/twilight.jpg", "m35_detail": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/detail.jpg", "m35_hero": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/hero.jpg", "m35_low": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/low.jpg", "m35_mobile": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/mobile.jpg", "m35_motion": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/motion.jpg", "m35_portrait": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/portrait.jpg", "m35_top": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/top.jpg", "m35_twilight": "submissions/Muse%20Glimmer%20-%203.5bit%20STQ%20-%20Basalt/gallery/twilight.jpg", "m3_hero": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/hero.jpg", "m3_low": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/low.jpg", "m3_mobile": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/mobile.jpg", "m3_motion": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/motion.jpg", "m3_portrait": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/portrait.jpg", "m3_top": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/top.jpg", "m3_twilight": "submissions/Muse%20Glimmer%20-%203bit%20STQ%20-%20Basalt/gallery/twilight.jpg", "nemo_detail": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/detail.jpg", "nemo_hero": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/hero.jpg", "nemo_low": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/low.jpg", "nemo_mobile": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/mobile.jpg", "nemo_motion": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/motion.jpg", "nemo_portrait": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/portrait.jpg", "nemo_top": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/top.jpg", "nemo_twilight": "submissions/Nemochonk%20-%20MXFP4%20-%20Basalt/gallery/twilight.jpg", "q38_hero": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/hero.jpg", "q38_low": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/low.jpg", "q38_mobile": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/mobile.jpg", "q38_motion": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/motion.jpg", "q38_portrait": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/portrait.jpg", "q38_top": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/top.jpg", "q38_twilight": "submissions/Qwen38_Flash_Next%20-%20IQ3_S%20-%20Strata/gallery/twilight.jpg", "q4_hero": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/hero.jpg", "q4_low": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/low.jpg", "q4_mobile": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/mobile.jpg", "q4_motion": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/motion.jpg", "q4_portrait": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/portrait.jpg", "q4_top": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/top.jpg", "q4_twilight": "submissions/Qwen4-35B-A3B%20-%20NVFP4%20-%20Basalt/gallery/twilight.jpg"},entries=[["ds", "DeepSeek API"], ["local", "Pelican Coast"], ["nemo", "Nemochonk"], ["q4", "Qwen4-35B-A3B"], ["hy", "Hy41 Flash"], ["m35", "Muse Glimmer 3.5-bit"], ["m3", "Muse Glimmer 3-bit"], ["q38", "Qwen38 Flash Next"]];
+
+(()=>{
+ const image=document.getElementById('caseImage');
+ const choices=document.querySelectorAll('#background button[data-view]');
+ function selectView(v){
+  image.src=files['q4_'+v];
+  image.alt=v==='low'?'Qwen4’s wheels seen close to the boardwalk. The front tire floats above the planks.':'Qwen4’s pelican and bicycle from the three-quarter camera at sunset.';
+  choices.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));
+ }
+ choices.forEach(b=>b.addEventListener('click',()=>selectView(b.dataset.view)));
+ selectView('hero');
+})();
 const el=id=>document.getElementById(id);
 document.querySelectorAll('.shot img').forEach(im=>{im.src=files[im.dataset.key]});
 const views={hero:'Hero 3/4',low:'Low Wheel',portrait:'Portrait',top:'Top-Down',twilight:'Twilight',mobile:'Phone'};
